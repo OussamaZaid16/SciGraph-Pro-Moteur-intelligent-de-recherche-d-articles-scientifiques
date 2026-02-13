@@ -1,0 +1,18 @@
+/* Fichier : style.css */
+body { font-family: 'Arial', sans-serif; margin: 0; background-color: #f4f4f4; }
+.header { background-color: #00629B; color: white; padding: 15px 40px; display: flex; align-items: center; }
+.header h1 { margin: 0; font-size: 24px; font-weight: bold; letter-spacing: 1px; }
+.search-container { background: #002d47; padding: 20px 40px; display: flex; justify-content: center; }
+.search-box { width: 60%; padding: 12px; font-size: 16px; border: none; border-radius: 2px 0 0 2px; }
+.search-btn { padding: 12px 25px; background: #FFC107; border: none; cursor: pointer; font-weight: bold; border-radius: 0 2px 2px 0; }
+
+.container { max-width: 1000px; margin: 20px auto; display: flex; gap: 20px; }
+.results { flex: 3; }
+.sidebar { flex: 1; }
+
+.article-card { background: white; padding: 20px; margin-bottom: 15px; border: 1px solid #ddd; border-left: 5px solid #00629B; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+.article-title { color: #00629B; font-size: 18px; text-decoration: none; font-weight: bold; }
+.article-meta { color: #666; font-size: 0.9em; margin-top: 5px; }
+.article-abstract { color: #333; margin-top: 10px; font-size: 0.95em; }
+
+.badge { background: #e0e0e0; padding: 2px 6px; font-size: 0.8em; border-radius: 4px; }
